@@ -7,6 +7,15 @@ export const metadata = {
 
 const posts = [
   {
+    title: "What to Forget in Unlearning?",
+    date: "2026",
+    readingTime: "External Link",
+    summary:
+      "Unlearning benchmarks hand methods a ready-made forget set, but a real request only names a work. We turn forget set curation, mapping 'forget this song' to the right training text, into a benchmark of its own. To appear at NeurIPS 2026.",
+    url: "https://cleanslate-unlearning.github.io/",
+    external: true,
+  },
+  {
     title: "[SWE-Smith Multilingual] Expanding to JavaScript",
     date: "2026",
     readingTime: "External Link",
