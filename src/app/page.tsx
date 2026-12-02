@@ -29,7 +29,10 @@ export default function Home() {
         className="motion-safe:transition-opacity motion-reduce:transition-none"
       >
         {/* Hero Section */}
-        <div className="flex flex-col justify-center relative" style={{ minHeight: windowHeight }}>
+        <div
+          className="flex flex-col justify-center relative pt-20 pb-8 md:pt-16 md:pb-0"
+          style={{ minHeight: windowHeight }}
+        >
           <div className="max-w-[65rem] mx-auto w-full px-4 sm:px-6 space-y-8 sm:space-y-12">
             <div className="grid md:grid-cols-[3fr_2fr] gap-6 sm:gap-10 lg:gap-12 items-center">
               {/* Left side - Name and Bio */}
@@ -51,7 +54,14 @@ export default function Home() {
                       <p>
                         I broadly work on problems related to language agents, model evaluation, and
                         making LLMs play nice with humans and each other. I&apos;m a Student
-                        Researcher at Google Research, where I work with{" "}
+                        Researcher at Google Research{" "}
+                        <img
+                          src="/deepmind.svg"
+                          alt=""
+                          className="h-4 inline ml-0.5 align-[-0.15em]"
+                          aria-hidden="true"
+                        />
+                        , where I work with{" "}
                         <a
                           href="https://daniel-halpern.com/"
                           target="_blank"
@@ -103,16 +113,22 @@ export default function Home() {
                         >
                           Prof. Monica Lam
                         </a>
-                        . After graduating, I spent a few months at NVIDIA as a Deep Learning
-                        Engineer.
+                        . After graduating, I spent a few months at NVIDIA{" "}
+                        <img
+                          src="/nvidia.svg"
+                          alt=""
+                          className="h-4 inline ml-0.5 align-[-0.15em]"
+                          aria-hidden="true"
+                        />{" "}
+                        as a Deep Learning Engineer.
                       </p>
                       <div className="my-4 sm:my-8"></div>
                       <p>
-                        Before that I was at{" "}
+                        Before that I was at Meta{" "}
                         <img
                           src="/meta.png"
                           alt=""
-                          className="h-3 inline mx-1 object-contain"
+                          className="h-3 inline ml-0.5 object-contain"
                           aria-hidden="true"
                         />{" "}
                         where I helped people around the world connect on Facebook groups. I built

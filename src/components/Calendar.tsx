@@ -27,6 +27,17 @@ export default function Calendar() {
 
   const events: CalendarEvent[] = [
     {
+      date: "Nov 2026",
+      dateSort: "2026-11",
+      title: "EverydayBench Preprint",
+      description:
+        "Released EverydayBench, a benchmark of 77 everyday tasks for evaluating whether agents deliver useful outcomes on the live web.",
+      category: "Research",
+      location: "Stanford",
+      link: "https://arxiv.org/abs/2611.25146",
+      day: 18,
+    },
+    {
       date: "Sep 2026",
       dateSort: "2026-09",
       title: "Joined Google Research",

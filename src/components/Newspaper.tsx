@@ -40,6 +40,20 @@ export default function Newspaper() {
   }, []);
   const newsItems: NewsItem[] = [
     {
+      date: "Nov 2026",
+      dateSort: "2026-11",
+      headline: "EverydayBench Tests Whether Agents Can Finish Real Everyday Tasks on the Live Web",
+      content:
+        "EverydayBench introduces 77 human-authored tasks across eight domains of everyday life and work, from shopping and trip planning to research and building artifacts. Each task fixes success criteria up front but lets agents choose their own outcomes, which are scored with deterministic constraint checks, verification of claims against cited webpages at evaluation time, and rubric-based grading of the final deliverable. Across 23 agent-model configurations, the best strict pass rate is 54.55%.",
+      authors:
+        "Huang, F., Wang, B., Li, C., Li, Y., Khatua, A., Shen, A., Choi, R. R. Z., Chen, C., ..., Koyejo, S., & Adeli, E.",
+      paperTitle:
+        "EverydayBench: Evaluating Satisfactory Completion of Live User-Facing Digital Work",
+      venue: "arXiv (2026)",
+      link: "https://arxiv.org/abs/2611.25146",
+      category: "Research",
+    },
+    {
       date: "Sep 2026",
       dateSort: "2026-09",
       headline: "Harbor Ports 80+ Agentic Benchmarks Into One Evaluation Stack",
@@ -48,7 +62,7 @@ export default function Newspaper() {
       authors: "Shi, L., Lin, H., Zhu, Z., Zhou, X., Li, X., ..., Khatua, A., ... et al.",
       paperTitle:
         "Harbor Adapters and Harbor-Index: Infrastructure and a Curated Meta-Dataset for Large-Scale Agentic Evaluation",
-      venue: "arXiv (2026)",
+      venue: "NeurIPS 2026 (Evaluations & Datasets)",
       link: "https://arxiv.org/abs/2609.04298",
       codeLink: "https://github.com/harbor-framework/harbor",
       category: "Research",
@@ -61,7 +75,7 @@ export default function Newspaper() {
         "Most unlearning work assumes the examples to forget are already known. This work studies the missing upstream step: mapping a request like “stop reproducing this book” to the actual data passed to an unlearning algorithm. The team introduces CleanSlate, a benchmark for forget set curation in language models.",
       authors: "Jha, A.*, Khatua, A.*, Allouah, Y., & Koyejo, S.",
       paperTitle: "What to Forget in Unlearning? Forget Set Curation for Language Models",
-      venue: "MemFM & FoGen @ ICML 2026",
+      venue: "NeurIPS 2026",
       link: "https://arxiv.org/abs/2608.14855",
       codeLink: "#",
       category: "Research",
@@ -90,7 +104,7 @@ export default function Newspaper() {
       paperTitle:
         "Detecting Corpus-Level Knowledge Inconsistencies in Wikipedia with Large Language Models",
       venue: "EMNLP 2025",
-      link: "#",
+      link: "https://aclanthology.org/2025.emnlp-main.1765/",
       codeLink: "#",
       category: "Research",
     },
@@ -104,7 +118,7 @@ export default function Newspaper() {
         "Durante, Z., Singh, S., Khatua, A., Agarwal, S., Tan, R., Lee, Y. J., Gao, J., Adeli, E., & Fei-Fei, L.",
       paperTitle: "VideoWeave: A Data-Centric Approach for Efficient Video Understanding",
       venue: "NeurIPS 2025 Workshop (Oral)",
-      link: "#",
+      link: "https://arxiv.org/abs/2601.06309",
       codeLink: "#",
       category: "Research",
     },
@@ -118,7 +132,7 @@ export default function Newspaper() {
         "Kugo, N., Li, X., Li, Z., Gupta, A., Khatua, A., Jain, N., Patel, C., Kyuragi, Y., Ishii, Y., Tanabiki, M., Kozuka, K., & Adeli, E.",
       paperTitle: "VideoMultiAgents: A Multi-Agent Framework for Video Question Answering",
       venue: "Panasonic",
-      link: "#",
+      link: "https://arxiv.org/abs/2504.20091",
       codeLink: "#",
       category: "Research",
     },
@@ -132,25 +146,9 @@ export default function Newspaper() {
       paperTitle:
         "IGB: Addressing The Gaps In Labeling, Features, Heterogeneity, and Size of Public Graph Datasets for Deep Learning Research",
       venue: "KDD 2023",
-      link: "#",
+      link: "https://dl.acm.org/doi/10.1145/3580305.3599843",
       codeLink: "#",
       category: "Research",
-    },
-    {
-      date: "In Progress",
-      dateSort: "2026-04",
-      headline:
-        "New Benchmark Reveals Coordination as Fundamental Challenge for Multi-Agent AI Systems",
-      content:
-        "Initial results from Cotomata, a multi-agent collaboration benchmark, show that LLM coordination in version-controlled programming environments suffers dramatically. Models drop from 70-75% accuracy (single-agent) to 20-30% (multi-agent), with majority of failures attributed to mismatched shared-state assumptions. The benchmark includes multi-agent interaction protocols and a failure analysis pipeline.",
-      authors:
-        "Khatua, A.¹, Zhu, H.¹, Tran, P.², Prabhudesai, A.², Yu, X.¹, Sadrieh, F.², Lieberwirth, J. K.², Fu, Y.¹, Ryan, M. J.¹, Pei, J.¹, & Yang, D.¹ (¹Stanford University, ²SAP)",
-      paperTitle: "The Curse of Coordination: Why Current AI Cannot be Your Teammates",
-      venue: "In Progress (Targeting ICML 2026)",
-      link: "#",
-      codeLink: "#",
-      category: "Work in Progress",
-      image: "/cotomata.jpeg",
     },
     {
       date: "Feb 2026",
@@ -160,9 +158,10 @@ export default function Newspaper() {
         "TherapyGym, a clinical evaluation and training framework for therapy chatbots, launched at Stanford. By decomposing therapeutic competence into measurable clinical skills, the framework trained a small open-source model (Qwen3-4B) with reinforcement learning to increase clinical skill scores 6x while reducing safety violations by 47%, matching the performance of much larger frontier models.",
       authors:
         "Huang, F., Chbeir, S., Khatua, A., Wang, S., Tan, S., Ye, K., Bailey, L., Daniel, M., Louie, R., Koyejo, S., & Adeli, E.",
-      paperTitle: "TherapyGym: A Clinical Evaluation and Training Framework for Therapy Chatbots",
-      venue: "Preprint (2026)",
-      link: "https://therapygym.stanford.edu/paper.pdf",
+      paperTitle:
+        "TherapyGym: Evaluating and Aligning Clinical Fidelity and Safety in Therapy Chatbots",
+      venue: "NeurIPS 2026 (Evaluations & Datasets)",
+      link: "https://arxiv.org/abs/2603.18008",
       codeLink: "https://github.com/fangruih/therapygym",
       category: "Research",
     },
@@ -175,8 +174,8 @@ export default function Newspaper() {
       authors:
         "Wu, S., Choi, E., Khatua, A., Wang, Z., He-Yueya, J., Weerasooriya, T. C., Wei, W., Yang, D., Leskovec, J., & Zou, J.",
       paperTitle: "HumanLM: Simulating Users with State Alignment Beats Response Imitation",
-      venue: "Preprint (2026)",
-      link: "https://humanlm.stanford.edu/HumanLM_paper.pdf",
+      venue: "arXiv (2026)",
+      link: "https://arxiv.org/abs/2603.03303",
       codeLink: "https://github.com/zou-group/humanlm",
       category: "Research",
     },
@@ -338,14 +337,29 @@ export default function Newspaper() {
               let patternIndex = 0;
 
               while (i < remainingItems.length && patternIndex < pattern.length) {
+                // Items with an image are much taller, so give them their own row
+                // instead of stretching (and leaving gaps in) the cards beside them.
+                if (remainingItems[i].image) {
+                  layoutGroups.push({ type: "full", items: [remainingItems[i]] });
+                  i++;
+                  continue;
+                }
                 const count = pattern[patternIndex];
                 if (count === 1) {
                   // Full row
                   layoutGroups.push({ type: "full", items: [remainingItems[i]] });
                   i++;
                 } else {
-                  // Multi-column row
-                  const items = remainingItems.slice(i, Math.min(i + count, remainingItems.length));
+                  // Multi-column row (stop before any item with an image)
+                  let end = i;
+                  while (
+                    end < remainingItems.length &&
+                    end < i + count &&
+                    !remainingItems[end].image
+                  ) {
+                    end++;
+                  }
+                  const items = remainingItems.slice(i, end);
                   layoutGroups.push({ type: "multi", items: items, columns: count });
                   i += items.length;
                 }
